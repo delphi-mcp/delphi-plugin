@@ -8,11 +8,9 @@ This plugin connects Claude to the Delphi server and adds a research skill that 
 
 In Claude, open the plugin directory, find Delphi and install it. Claude asks you to sign in to your Delphi account the first time it uses a Delphi tool. A Delphi subscription is required.
 
-In Claude Code: `/plugin install delphi` from the directory, or add the server yourself with `claude mcp add --transport http delphi https://delphi-mcp.com/mcp`.
-
 ## What it includes
 
-- `.mcp.json`: the Delphi server at `https://delphi-mcp.com/mcp`.
+- The connection to the Delphi server.
 - `skills/canadian-legal-research`: the research method.
 
 ## What it sends
