@@ -1,7 +1,6 @@
 {
   "name": "delphi",
-  "displayName": "Delphi",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Research Canadian case law and legislation with Delphi: plain-language search, paragraph pinpoints, a citator, and citation checking for drafts.",
   "author": {
     "name": "Delphi MCP",
