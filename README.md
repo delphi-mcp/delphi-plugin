@@ -1,4 +1,4 @@
-# Delphi
+# Delphi for Claude
 
 Delphi gives Claude direct access to Canadian law: about 1.7 million English-language court and tribunal decisions and statutes from the Supreme Court of Canada, the federal courts, and every province and territory outside Quebec. Claude can find the leading cases on a question, read the paragraph that supports each point, check whether a case is still good law, and verify every citation in a draft.
 
