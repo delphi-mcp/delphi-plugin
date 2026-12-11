@@ -1,4 +1,4 @@
-# Delphi for Claude
+# Delphi Canadian Law
 
 Delphi gives Claude direct access to Canadian law: about 1.7 million English-language court and tribunal decisions and statutes from the Supreme Court of Canada, the federal courts, and every province and territory outside Quebec. Claude can find the leading cases on a question, read the paragraph that supports each point, check whether a case is still good law, and verify every citation in a draft.
 
@@ -6,7 +6,7 @@ This plugin connects Claude to the Delphi server and adds a research skill that 
 
 ## Install
 
-In Claude, open the plugin directory, find Delphi and install it. Claude asks you to sign in to your Delphi account the first time it uses a Delphi tool. A Delphi subscription is required.
+In Claude, open the plugin directory, find Delphi Canadian Law and install it. Claude asks you to sign in to your Delphi account the first time it uses a Delphi tool. A Delphi subscription is required.
 
 ## What it includes
 
